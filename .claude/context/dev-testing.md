@@ -1,10 +1,10 @@
 ---
-generated-from-commit: 2caee17
+generated-from-commit: de4789a1f852ed3849a54d45d99ef66c0edc12b6
 generated-from-branch: main
 generated-date: 2026-07-06
 covers-paths:
   - tools/doc-ingest.py
-last-verified-commit: 2caee17
+last-verified-commit: de4789a1f852ed3849a54d45d99ef66c0edc12b6
 ---
 
 # Test di sviluppo

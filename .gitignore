@@ -19,3 +19,7 @@ vault-spagnolo/
 __pycache__/
 *.pyc
 .venv/
+
+# Profilo del learner: contiene campi personali, anche di tipo sanitario. Resta locale; la forma
+# e' in LEARNER_PROFILE.example.md (ADR della storia sanata del 2026-12-03)
+LEARNER_PROFILE.md
