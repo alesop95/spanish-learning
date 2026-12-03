@@ -2,7 +2,13 @@
 
 > Append-only, in ordine cronologico inverso.
 
-## 2026-07-07 — Consolidamento spa-01
+## 2026-12-03 - Profilo del learner fuori da git, storia sanata
+
+Per decisione del proprietario, registrata in my-cv (ADR-019), `LEARNER_PROFILE.md` esce dal repository pubblico perché contiene campi personali, compresi quelli di tipo sanitario del profilo cognitivo: la storia è stata riscritta per toglierlo da tutti i commit e per sostituire il nome di un repository aziendale che una vecchia versione del template aveva scritto in `lezioni-recepite.json`. Il file resta su disco ed è ignorato; la forma sta in `LEARNER_PROFILE.example.md`. Il backup completo della storia precedente è fuori dal repository, sulla postazione.
+
+---
+
+## 2026-07-07 - Consolidamento spa-01
 
 Commit: successivo a 2caee17, non ancora committato File toccati: `LEARNER_PROFILE.md` (`progress.roadmap_module: spa-01-consolidato`), `SESSION-LOG.md` (voce del secondo tentativo).
 
@@ -10,7 +16,7 @@ Motivo: su richiesta dell'utente, secondo giro immediato di verifica su spa-01 c
 
 Non ancora eseguito: commit delle modifiche, spa-02 (prossimo modulo, mazzo Anki falsi amici già pronto), collegamento reale di Anki.
 
-## 2026-07-07 — Prima unità reale: spa-01
+## 2026-07-07 - Prima unità reale: spa-01
 
 Commit: successivo a 2caee17, non ancora committato File toccati: `LEARNER_PROFILE.md` (`progress.roadmap_module: spa-01`), `SESSION-LOG.md` (voce di sessione con esito), `context/current-work.md` (feature di onboarding chiusa, definition of done completa).
 
@@ -18,7 +24,7 @@ Motivo: prima esecuzione reale di `/learn` dopo la chiusura del giro di sviluppo
 
 Non ancora eseguito: commit delle modifiche, collegamento reale di Anki, un secondo mini-dialogo di consolidamento su spa-01 nella prossima sessione.
 
-## 2026-07-07 — Documentazione operativa (README.md)
+## 2026-07-07 - Documentazione operativa (README.md)
 
 Commit: successivo a 2caee17, non ancora committato File toccati: nuovo `README.md` (guida pubblica: architettura in breve, `/profile`, ciclo `/learn`+`/review`, `doc-ingest.py` con OCR, collegamento Anki, generazione del mazzo falsi amici, vault Obsidian, stato del progetto, riferimenti), `CLAUDE.md` (indicizza `README.md` e i due script tracciati sotto `tools/`, corregge un grassetto residuo nella prosa non conforme a `rules/interaction-style.md`, aggiunge il vincolo su ADR-007), `context/current-work.md` (criterio di definition of done chiuso).
 
@@ -26,9 +32,9 @@ Motivo: a chiusura del giro di sviluppo, l'utente ha chiesto la documentazione o
 
 Non ancora eseguito: commit di tutte le modifiche pendenti (secondo commit del progetto), prima unità reale con `/learn`, installazione di Anki desktop + AnkiConnect.
 
-## 2026-07-07 — Chiusura del giro di sviluppo: Anki verificato, OCR, mazzo falsi amici, catalogo corretto
+## 2026-07-07 - Chiusura del giro di sviluppo: Anki verificato, OCR, mazzo falsi amici, catalogo corretto
 
-Commit: successivo a 2caee17, non ancora committato File toccati: `.mcp.json` (comando reale `@ankimcp/anki-mcp-server --stdio`, non più un tentativo), `tools/doc-ingest.py` (fallback OCR con `lang="eng+spa"`, nota su `TESSDATA_PREFIX`), nuovo `tools/generate-falsos-amigos-deck.py` (genanki, 18 falsi amici + 4 interferenze grammaticali), `SOURCES.md` (catalogo libri corretto da campione a lettura integrale delle 13 righe reali — scoperti due libri cartacei non catalogati prima, tra cui "Contacto - Curso de español para italianos" molto pertinente; confermato che "Spanish Pronouns and Prepositions" è un libro reale genuinamente assente dall'archivio; risolto il dubbio sulle due copie di "Spanish Verb Tenses", identiche, duplicato rimosso su conferma esplicita), `context/roadmap.md` e `context/STACK.md` aggiornati di conseguenza.
+Commit: successivo a 2caee17, non ancora committato File toccati: `.mcp.json` (comando reale `@ankimcp/anki-mcp-server --stdio`, non più un tentativo), `tools/doc-ingest.py` (fallback OCR con `lang="eng+spa"`, nota su `TESSDATA_PREFIX`), nuovo `tools/generate-falsos-amigos-deck.py` (genanki, 18 falsi amici + 4 interferenze grammaticali), `SOURCES.md` (catalogo libri corretto da campione a lettura integrale delle 13 righe reali - scoperti due libri cartacei non catalogati prima, tra cui "Contacto - Curso de español para italianos" molto pertinente; confermato che "Spanish Pronouns and Prepositions" è un libro reale genuinamente assente dall'archivio; risolto il dubbio sulle due copie di "Spanish Verb Tenses", identiche, duplicato rimosso su conferma esplicita), `context/roadmap.md` e `context/STACK.md` aggiornati di conseguenza.
 
 Ambiente di sistema toccato (fuori da git, ma rilevante per riprodurre l'ambiente): installati via `winget` i binari Tesseract OCR (`UB-Mannheim.TesseractOCR`) e Poppler (`oschwartz10612.Poppler`); scaricato il pacchetto lingua spagnola di Tesseract in una cartella utente dedicata (l'installer di base include solo l'inglese); installati via pip i pacchetti `pytesseract`, `pdf2image`, `genanki`, e le estensioni `markitdown[pdf,docx,xlsx]` già usate per l'ingestione base.
 
@@ -38,7 +44,7 @@ Un tentativo di cancellazione automatica del PDF duplicato è stato bloccato dal
 
 Non ancora eseguito: installazione di Anki desktop + AnkiConnect (a carico dell'utente, resta l'unico prerequisito mancante per attivare davvero lo spaced repetition); import del mazzo falsi amici in Anki; documentazione operativa (prossimo passo dichiarato dall'utente).
 
-## 2026-07-06 — Prima esecuzione di /profile e log delle sessioni
+## 2026-07-06 - Prima esecuzione di /profile e log delle sessioni
 
 Commit: successivo a 2caee17, non ancora committato File toccati: `LEARNER_PROFILE.md` (popolato con obiettivo, livello principiante, cadenza 3-4x/settimana, tempo variabile, nessun profilo cognitivo dichiarato, stile visivo+testuale+hands-on, e roadmap pedagogica spa-01…spa-11), nuovo `SESSION-LOG.md` (tracciato), note di progetto aggiunte a `.claude/skills/learn-topic/SKILL.md` e `.claude/skills/review-session/SKILL.md` per loggare data, ora e durata reale di ogni sessione, `CLAUDE.md` (indicizza `SESSION-LOG.md`), `context/roadmap.md` (priorità 1 chiusa, aggiunta idea a bassa priorità di un deploy pubblico leggibile di profilo/fonti/log sessioni oltre alla semplice lettura già possibile su GitHub), `context/current-work.md` (due criteri di definition of done spuntati).
 
@@ -46,7 +52,7 @@ Motivo: l'utente ha eseguito i comandi git manuali (primo commit/push) e ha chie
 
 Non ancora eseguito: prima unità con `/learn` (definition of done ancora aperta), installazione Anki desktop/AnkiConnect.
 
-## 2026-07-06 — Inizializzazione del sistema di progetto e attivazione del tutor di apprendimento
+## 2026-07-06 - Inizializzazione del sistema di progetto e attivazione del tutor di apprendimento
 
 Commit: 2caee17 File toccati: intera anatomia `.claude/` (dal template `E:\template-claude-developing`), pacchetto `learning-agent` (agenti, skill, comandi, `LEARNER_PROFILE.md`, riferimento pedagogico), pacchetto `doc-ingest` (`tools/doc-ingest.py`), `SOURCES.md`, `.gitignore`, `CLAUDE.md`, `CLAUDE.local.md`, `_notes/{DIARIO,RESOCONTO,TEST-CHECKLIST}.md`, `.mcp.json` (anki-mcp-server).
 

@@ -1,5 +1,5 @@
 ---
-generated-from-commit: 2caee17
+generated-from-commit: de4789a1f852ed3849a54d45d99ef66c0edc12b6
 generated-from-branch: main
 generated-date: 2026-07-06
 covers-paths:
@@ -8,7 +8,7 @@ covers-paths:
   - tools/generate-falsos-amigos-deck.py
   - _notes/.tmp-doc-cache/**
   - vault-spagnolo/**
-last-verified-commit: PENDING-NEXT-COMMIT
+last-verified-commit: fae967d845cdd7230e3eda0b174699174a969c3a
 ---
 
 # Stack di apprendimento

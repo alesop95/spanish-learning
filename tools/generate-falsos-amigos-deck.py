@@ -72,9 +72,9 @@ FALSOS_AMIGOS = [
     ("topo", "topo (mouse)", "talpa (mole)", "ratón", "El topo cava túneles bajo el jardín."),
     ("gamba", "gamba (leg)", "gambero (shrimp/prawn)", "pierna", "Pedimos gambas a la plancha."),
     ("mantel", "mantello (cloak)", "tovaglia (tablecloth)", "manto / capa", "Pon el mantel antes de cenar."),
-    ("aula", "aula (classroom, in realtà uguale)", "aula, ma anche 'aura' in alcuni contesti letterari — attenzione minima, quasi vero amico", "aula", "La clase empieza en el aula 3."),
+    ("aula", "aula (classroom, in realtà uguale)", "aula, ma anche 'aura' in alcuni contesti letterari - attenzione minima, quasi vero amico", "aula", "La clase empieza en el aula 3."),
     ("subir", "subire (to suffer/undergo)", "salire (to go up)", "sufrir / padecer", "Vamos a subir la montaña este fin de semana."),
-    ("presunto", "presunto (alleged); non 'prosciutto'", "presunto (alleged) — quasi vero amico, ma occhio a non pensare al salume", "jamón (per il salume)", "El presunto culpable fue detenido ayer."),
+    ("presunto", "presunto (alleged); non 'prosciutto'", "presunto (alleged) - quasi vero amico, ma occhio a non pensare al salume", "jamón (per il salume)", "El presunto culpable fue detenido ayer."),
     ("squadra", "squadra (team, in italiano)", "escuadra = strumento da disegno/riga a squadra; il team si dice 'equipo'", "equipo", "Nuestro equipo ganó el partido."),
 ]
 
