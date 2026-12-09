@@ -1,9 +1,9 @@
 ---
-generated-from-commit: de4789a1f852ed3849a54d45d99ef66c0edc12b6
+generated-from-commit: ca91efeee232e973c12a880582cafea1832c130a
 generated-from-branch: main
 generated-date: 2026-07-06
 covers-paths: []
-last-verified-commit: ad772e3034a3e4992ad4a898224c74d71ef64cb2
+last-verified-commit: 1808e5e0aff55ee44505ef61da11f05f3833c39f
 stato: in verifica
 ---
 
